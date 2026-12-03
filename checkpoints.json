@@ -1,0 +1,6 @@
+{
+  "ra": {"round": 3, "threshold": 0.48, "kernel": 0},
+  "carotid": {"round": 3, "threshold": 0.45, "kernel": 5},
+  "camus": {"round": 2, "threshold": 0.48, "kernel": 7},
+  "ultrasound_nerve": {"round": 2, "threshold": 0.45, "kernel": 0}
+}
